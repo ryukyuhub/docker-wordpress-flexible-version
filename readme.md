@@ -1,3 +1,17 @@
+## インストール方法
+1. `docker compose up` でコンテナ起動
+2. http://localhost:8080 でWordPressにアクセス
+3. Wordpressの新規インストールをする
+   - データベース名：wordpress
+   - ユーザー名：wordpress_user
+   - パスワード：wordpress_password
+   - データベースホスト：mysql
+
+## 開発フロー
+1. `themes/` と `plugins/` でファイル編集
+2. 変更は即座にコンテナに反映される
+3. http://localhost:8081 でphpMyAdminにアクセス
+
 ## ディレクトリ構成
 ```
 /
@@ -52,13 +66,6 @@
 - 8080: WordPress（HTTP）
 - 8081: phpMyAdmin
 - 3308: MySQL（外部接続用）
-
-## 開発ワークフロー
-1. `docker compose up` でコンテナ起動
-2. `themes/` と `plugins/` でファイル編集
-3. 変更は即座にコンテナに反映される
-4. http://localhost:8080 でWordPressアクセス
-5. http://localhost:8081 でphpMyAdminアクセス
 
 ## ホストからコンテナに入る
 ```bash
